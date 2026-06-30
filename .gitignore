@@ -1,0 +1,8 @@
+/.env
+/.agents
+backend/.agents
+backend/dist
+backend/node_modules
+frontend/.agents
+frontend/dist
+frontend/node_modules

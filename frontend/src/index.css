@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: 38 32 28;
+  --sand: 244 238 229;
+  --clay: 204 160 128;
+  --ember: 173 90 54;
+  --moss: 112 146 102;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Work Sans', 'Segoe UI', sans-serif;
+  color: rgb(var(--ink));
+  background:
+    radial-gradient(circle at top left, rgba(204, 160, 128, 0.35), transparent 28%),
+    radial-gradient(circle at top right, rgba(173, 90, 54, 0.18), transparent 26%),
+    linear-gradient(180deg, rgba(252, 248, 243, 1) 0%, rgba(244, 238, 229, 1) 100%);
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(38, 32, 28, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(38, 32, 28, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.6), transparent 90%);
+}
+
+#root {
+  position: relative;
+  isolation: isolate;
+}
+
+::selection {
+  background: rgba(173, 90, 54, 0.18);
+}
